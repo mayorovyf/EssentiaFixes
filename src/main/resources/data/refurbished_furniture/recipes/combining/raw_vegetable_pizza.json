@@ -1,0 +1,9 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "examplemod_recipe_enable_dummy"
+    }
+  ],
+  "type": "refurbished_furniture:cutting_board_combining"
+}

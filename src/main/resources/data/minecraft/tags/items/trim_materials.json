@@ -1,0 +1,19 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:quartz",
+    "minecraft:iron_ingot",
+    "minecraft:netherite_ingot",
+    "minecraft:redstone",
+    "minecraft:copper_ingot",
+    "minecraft:gold_ingot",
+    "minecraft:emerald",
+    "minecraft:diamond",
+    "minecraft:lapis_lazuli",
+    "minecraft:amethyst_shard",
+    "cataclysm:ignitium_ingot",
+    "cataclysm:cursium_ingot",
+    "cataclysm:witherite_ingot",
+    "cataclysm:ancient_metal_ingot"
+  ]
+}

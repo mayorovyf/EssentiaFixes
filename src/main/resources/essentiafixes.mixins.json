@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.mayo.essentiafixes.mixin",
+  "plugin": "dev.mayo.essentiafixes.mixin.EssentiaFixesMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BbsSoundsMixin",
+    "ValhelsiaStructuresMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

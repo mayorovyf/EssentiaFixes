@@ -1,0 +1,18 @@
+{
+  "type": "refurbished_furniture:workbench_constructing",
+  "materials": [
+    {
+      "count": 2,
+      "tag": "forge:rods/wooden"
+    },
+    {
+      "count": 4,
+      "item": "minecraft:green_wool"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "valhelsia_furniture:green_curtain"
+  },
+  "show_notification": false
+}
